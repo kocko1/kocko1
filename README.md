@@ -28,7 +28,7 @@ An always-on-top desktop AI companion with animations, voice input, and support 
 `Electron` · `JavaScript`
 
 **🧩 Smaller tools**
-An MCP server for game-modding asset pipelines, **ClearBar** (a Windows taskbar tweaker), a Chrome extension that auto-resumes downloads, and a custom Minecraft resource pack.
+An MCP server for game-modding asset pipelines, **ClearBar** (a Windows taskbar tweaker), a Chrome extension that auto-resumes downloads.
 
 ## 🧰 Tech
 
