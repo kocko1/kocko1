@@ -1,8 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35697760/README.md)
-# Hey, I'm kocko1 👋
 
-I like building things from the bare metal up: circuit boards, robots, games, and local AI tools.
-Right now I'm building a **robot dog**, an **8-bit computer on a PCB**, and a **3D action RPG**.
 
 ## 🔧 Projects
 
